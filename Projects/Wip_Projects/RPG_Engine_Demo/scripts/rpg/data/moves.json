@@ -1,0 +1,5 @@
+[
+	{"id": 0, "name": "Slice", "type": "physical", "min_level": 1, "stamina": 5, "attack_addition": 10, "effect": "none"},
+	{"id": 1, "name": "Huge Slice", "type": "physical", "min_level": 1, "stamina": 10, "attack_addition": 20, "effect": "none"},
+	{"id": 2, "name": "Stab", "type": "physical", "min_level": 1, "stamina": 6, "attack_addition": 12, "effect": "none"}
+]

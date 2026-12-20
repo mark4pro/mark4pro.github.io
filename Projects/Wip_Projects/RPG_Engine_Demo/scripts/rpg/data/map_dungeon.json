@@ -1,0 +1,29 @@
+{
+	"id": "test_map",
+	"grid_size": 64,
+	"walls": [
+		"####################",
+		"#..##..######...#..#",
+		"#..##..#....#...#..#",
+		"#..##..#....#..##..#",
+		"#..##..#.......##..#",
+		"#......#.......##..#",
+		"#......#....#..##..#",
+		"#####..#....#......#",
+		"#####..######......#",
+		"####################"
+	],
+	"objects": [
+		{"type": "portal_exit", "cell": [1, 1], "link": 1},
+		{"type": "stairs_exit", "cell": [5, 1], "offset": [32, 0]},
+		{"type": "yellow_key", "cell": [15, 1], "link": 1},
+		{"type": "stairs_entrance", "cell": [18, 1]},
+		{"type": "wall_corner", "cell": [8, 2], "rot": -90},
+		{"type": "wall_corner", "cell": [11, 2], "rot": 0},
+		{"type": "portal", "cell": [9, 4], "offset": [32, 32], "link": 1},
+		{"type": "yellow_door", "cell": [12, 4], "offset": [0, 32], "link": 1},
+		{"type": "wall_corner", "cell": [8, 7], "rot": 180},
+		{"type": "wall_corner", "cell": [11, 7], "rot": 90},
+		{"type": "chest", "cell": [6, 8]}
+	]
+}
